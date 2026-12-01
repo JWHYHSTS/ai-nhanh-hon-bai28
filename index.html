@@ -263,7 +263,7 @@ function loadQ() {
 function startTimer() {
   clearInterval(tick); tLeft = LIMIT; drawTimer();
   tick = setInterval(() => { tLeft--; drawTimer(); if (tLeft <= 5 && tLeft > 0) sTick();
-    if (tLeft <= 0) { clearInterval(tick); if (!answered) reveal(null, true); } }, 1000);
+    if (tLeft <= 0) { clearInterval(tick); if (!answered) { sBad(); toast("HẾT GIỜ! Mời chọn đáp án", "time"); } } }, 1000);
 }
 function drawTimer() {
   const v = Math.max(0, tLeft); $("tnum").textContent = v; $("tfill").style.width = (v / LIMIT * 100) + "%";
