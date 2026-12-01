@@ -195,12 +195,12 @@ const QUESTIONS = [
   { q: "Lệnh Merge Down gộp lớp đang chọn với lớp nào?",
     o: ["Lớp trên cùng", "Lớp nền dưới cùng", "Lớp được hiển thị ngay bên dưới", "Tất cả các lớp"], a: 2,
     e: "Merge Down gộp lớp được chọn với <b>lớp được hiển thị ngay sát bên dưới</b> nó (SGV)." },
-  { q: "Lớp ảnh có tên “Frame 2 (1000ms)” sẽ được hiển thị trong bao lâu?",
-    o: ["0,1 giây", "1 giây", "10 giây", "1000 giây"], a: 1,
-    e: "Cụm <b>(Xms)</b> sau tên lớp là số mili-giây hiển thị: 1000 ms = <b>1 giây</b>." },
-  { q: "Delay between frames where unspecified là 2000. Lớp “Frame 4” (không ghi thời gian) hiển thị bao lâu?",
-    o: ["0,5 giây", "1 giây", "2 giây", "Không hiển thị"], a: 2,
-    e: "Khung hình chưa được đặt thời gian dùng giá trị Delay: 2000 ms = <b>2 giây</b>." }
+  { q: "Ảnh động có 4 lớp: Frame 1 (500ms), Frame 2, Frame 3 (1500ms), Frame 4. Ô Delay between frames where unspecified đặt là 1000. Mỗi vòng lặp của ảnh động kéo dài bao lâu?",
+    o: ["2 giây", "3 giây", "4 giây", "5 giây"], a: 2,
+    e: "Frame 2 và Frame 4 chưa ghi thời gian nên dùng 1000 ms. Tổng: 500 + 1000 + 1500 + 1000 = 4000 ms = <b>4 giây</b>." },
+  { q: "Bạn An tạo ảnh động con ngựa phi nhưng khi chạy thử, con ngựa lại chạy lùi. Nguyên nhân có thể là gì?",
+    o: ["Chưa tích Loop forever", "Thứ tự các lớp ảnh bị đảo ngược", "Thời gian mỗi khung hình quá ngắn", "Chưa khoá các lớp ảnh"], a: 1,
+    e: "Các khung hình hiện lần lượt từ lớp dưới cùng lên lớp trên cùng. Nếu <b>thứ tự lớp bị đảo</b>, động tác chạy ngược lại nên con ngựa chạy lùi." }
 ];
 const TEAM_COLORS = ["#E5484D", "#3E7BFA", "#F5A524", "#18A058"];
 const LIMIT = 20;
